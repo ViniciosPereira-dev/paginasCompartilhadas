@@ -322,7 +322,11 @@ export async function getAllRequests(req, res) {
                     select: {
                         id: true,
                         title: true,
-                        author: true
+                        author: true,
+                        genre: true,
+                        isbn: true,
+                        status: true,
+                        userId: true
                     }
                 }
             },
